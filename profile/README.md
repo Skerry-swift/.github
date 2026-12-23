@@ -15,4 +15,6 @@ Skerry builds websites the way the islands architecture describes them: a calm s
 - **Checked by the compiler.** Routes, props, forms and errors are Swift types shared by the server and the client, so a broken link or a missing field fails the build.
 - **Built-ins for the hard parts.** Images, fonts, structured data, security headers and accessibility checks come with the framework.
 
-Skerry is in early development and has no public release yet.
+Skerry is in early development and has no release yet. Images, fonts, forms and server data work today; the WebAssembly islands are still to come.
+
+[Website](https://skerry-swift.github.io/) · [Introduction](https://skerry-swift.github.io/docs/) · [Source](https://github.com/Skerry-swift/skerry) · [Discussions](https://github.com/Skerry-swift/skerry/discussions)
